@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACTIVITY 1</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body style="background-color: #023047; ">
+    <h1 style="text-align: center; font-family: Arial, Helvetica, sans-serif;
+    color: #ffb703;">Account & Contact Information</h1>
+    <!-- ...existing code... -->
+    <form 
+    style="display: flex; flex-direction: column; align-items: center; font-family: Arial, Helvetica, sans-serif;
+    color: #ffb703; margin-top: 40px; gap: 20px;">
+
+        <fieldset id="acc" 
+        style="border-radius: 10px; display: flex; flex-direction: column; gap: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Account Information</h3>
+            <label for="name">Name:</label>
+            <div style="display: flex; gap: 20px;">
+                <input id="first-name" name="first-name" type="text" required placeholder="First Name"/>
+                <input id="surname" name="surname" type="text" required placeholder="First Name"/>
+            </div>
+
+            <label for="password">Password (Minimum 8 Characters):</label>
+            <input id="password" name="password" type="password" required pattern=".{8,}" />
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input id="confirm-password" name="confirm-password" type="password" required pattern=".{8,}" />
+        </fieldset>
+
+        <fieldset id="contact"
+        style="border-radius: 10px; display: flex; flex-direction: column; gap: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Contact Info</h3>
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="phone">Phone:</label>
+            <input id="phone" name="phone" type="tel" required pattern="[0-9]{9,}" placeholder="(ex.:091234567)"/>
+
+            <label for="address">Address:</label>
+            <input id="address" name="address" type="text" required />
+
+            <label for="city">City:</label>
+            <input id="city" name="city" type="text" required />
+
+            <label for="province">Province:</label>
+            <input id="province" name="province" type="text" required />
+
+            <label for="bday">Date of Birth:</label>
+            <input id="bday" name="bday" type="date" required />
+        </fieldset>
+
+        <fieldset id="position" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Applying Position</h3>
+            <label for="position">Position:</label>
+            <input id="position" name="position" type="text" required />
+
+            <h3 style="margin-top: 15px;">Type of Work</h3>
+            <label><input type="radio" name="work-type" value="permanent"> Permanent</label><br>
+            <label><input type="radio" name="work-type" value="temporary"> Temporary</label><br>
+            <label><input type="radio" name="work-type" value="both"> Both</label><br>
+            <label><input type="radio" name="work-type" value="other"> Other</label>
+
+            <h3 style="margin-top: 15px;">Please Upload Resume</h3>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" />
+        </fieldset>
+
+        <fieldset id="cover-letter" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Cover Letter or Additional Information</h3>
+            <textarea name="cover-letter" rows="6" style="width: 100%; border-radius: 7px; border: 3px solid #023047; background-color: #8ecae6;" placeholder="Type here..."></textarea>
+        </fieldset>
+
+        <fieldset id="status" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Veteran Status</h3>
+            <label><input type="radio" name="veteran-status" value="veteran"> I am a veteran</label><br>
+            <label><input type="radio" name="veteran-status" value="special-disabled-veteran"> I am a special disabled veteran</label><br>
+            <label><input type="radio" name="veteran-status" value="recently-separated-veteran"> I am a recently separated veteran</label><br>
+            <label><input type="radio" name="veteran-status" value="other-protected-veteran"> I am an other protected veteran</label><br>
+            <label><input type="radio" name="veteran-status" value="not-veteran"> I am not a veteran</label><br>
+            <label><input type="radio" name="veteran-status" value="prefer-not-answer"> Prefer Not To Answer</label>
+        </fieldset>
+
+        <fieldset id="gender" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Gender</h3>
+            <label><input type="radio" name="gender" value="female"> Female</label><br>
+            <label><input type="radio" name="gender" value="male"> Male</label><br>
+            <label><input type="radio" name="gender" value="trans-female"> Transgender Female</label><br>
+            <label><input type="radio" name="gender" value="trans-male"> Transgender Male</label><br>
+            <label><input type="radio" name="gender" value="prefer-not-answer"> Prefer Not To Answer</label><br>
+            <label><input type="radio" name="gender" value="not-listed"> Not Listed</label>
+        </fieldset>
+
+        <fieldset id="disability" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Disabilities</h3>
+            <label><input type="radio" name="disability" value="none"> I have no disability</label><br>
+            <label><input type="radio" name="disability" value="multiple-impairments"> I have two or more impairments and/or disabling medical conditions.</label><br>
+            <label><input type="radio" name="disability" value="learning-difficulty"> I have a Specific Learning Difficulty (e.g. Dyslexia/Dyspraxia/AD(HD)).</label><br>
+            <label><input type="radio" name="disability" value="autism-spectrum"> I have a social/communication impairment such as Asperger's syndrome/other autistic spectrum disorder.</label><br>
+            <label><input type="radio" name="disability" value="long-standing-illness"> I have a long standing illness or health condition such as cancer, HIV, diabetes, chronic heart disease, or epilepsy.</label><br>
+            <label><input type="radio" name="disability" value="physical-mobility"> I have a physical impairment or mobility issues (e.g. difficulty using arms/using a wheelchair or crutches).</label><br>
+            <label><input type="radio" name="disability" value="deaf-hearing"> I am deaf or have a serious hearing impairment.</label><br>
+            <label><input type="radio" name="disability" value="blind-visual"> I am blind or have a serious visual impairment uncorrected by glasses.</label><br>
+            <label><input type="radio" name="disability" value="prefer-not-answer"> Prefer not to answer</label><br>
+            <label><input type="radio" name="disability" value="not-listed"> I have a disability, impairment or medical condition not listed here</label>
+        </fieldset>
+
+        <fieldset id="race" style="border-radius: 10px; width: 520px; border-color: #8ecae6; font-size: 17px;">
+            <h3>Race</h3>
+            <label><input type="radio" name="race" value="american-native"> American Native or Alaska Native</label><br>
+            <label><input type="radio" name="race" value="asian"> Asian</label><br>
+            <label><input type="radio" name="race" value="black-african-american"> Black or African American</label><br>
+            <label><input type="radio" name="race" value="pacific-islander"> Native Hawaiian or Other Pacific Islander</label><br>
+            <label><input type="radio" name="race" value="white"> White</label><br>
+            <label><input type="radio" name="race" value="two-or-more"> Two or more races</label><br>
+            <label><input type="radio" name="race" value="decline"> Decline to specify</label><br>
+            <label><input type="radio" name="race" value="other"> Other</label>
+        </fieldset>
+
+        <button type="submit" id="submit">Submit</button>
+
+        <script src="index.js"></script>
+    </form>
+<!-- ...existing code... -->
+</body>
+</html>
