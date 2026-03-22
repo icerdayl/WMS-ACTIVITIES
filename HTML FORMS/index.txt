@@ -1,0 +1,108 @@
+/**********HTML***************/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACTIVITY 1</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body style="background-color: #023047; ">
+    <h1 style="text-align: center; font-family: Arial, Helvetica, sans-serif;
+    color: #ffb703;">Account & Contact Information</h1>
+    <form 
+    style="display: flex; justify-content: center; align-content: center; font-family: Arial, Helvetica, sans-serif;
+    color: #ffb703; margin-top: 70px; gap: 50px;">
+        <fieldset id="acc" 
+        style="border-radius: 10px; display: flex; flex-direction: column;  gap: 5px; width: 260px; border-color: #8ecae6;
+        gap: 10px; font-size: 17px;">
+            <legend><strong>Account Info</strong></legend>
+            <label for="name">Username:</label>
+            <input type="text" required />
+
+            <label for="password">Password (Minimum 8 Characters):</label>
+            <input type="password" required pattern=".{8,}" />
+
+            <label for="password">Confirm Password:</label>
+            <input type="password" required pattern=".{8,}" />
+        </fieldset>
+
+        <fieldset id="contact"
+        style="border-radius: 10px; display: flex; flex-direction: column; gap: 5px; width: 260px; border-color: #8ecae6; font-size: 17px;">
+            <legend><strong>Contact Info</strong></legend>
+            <label for="email">Email:</label>
+            <input type="email" required />
+
+            <label for="phone">Phone:</label>
+            <input type="text" required />
+
+            <label for="address">Address:</label>
+            <input type="text" required />
+
+            <label for="city">City:</label>
+            <input type="text" required />
+
+            <label for="country">Country:</label>
+            <input type="text" required />
+
+            <label for="bday">Date of Birth:</label>
+            <input type="date" required />
+
+            <label for="gender">Gender:</label>
+            <select name="gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to Say</option>
+            </select>
+
+            <button type="submit" style="cursor: pointer;">Submit</button>
+        </fieldset>
+    </form>
+</body>
+</html>
+
+
+/**********CSS***************/
+input, select{
+    background-color: #8ecae6;
+    border-radius: 7px;
+    height: 25px;
+    border-width: 3px;
+    border-color: #023047;
+}
+
+button{
+    border-color: white;
+    border-radius: 7px;
+    font-weight: bold;
+    color: #023047;
+    height: 30px;
+}
+
+button:hover{
+    background-color: #ffaa00;
+    border-color: #ffaa00;
+    border-radius: 7px;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #023047;
+    height: 30px;
+    transition: 0.5s ease-in;
+}
+
+
+#acc:hover{
+    background-color: #023047;
+    color: #ffaa00;
+    transform: scale(1.05);
+    transition: 1s; 
+    border-width: 7px;
+}
+
+#contact:hover{
+    background-color: #023047;
+    color: #ffaa00;
+    transform: scale(1.05);
+    transition: 1s; 
+    border-width: 7px;
+}

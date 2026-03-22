@@ -1,0 +1,48 @@
+input, select{
+    background-color: #8ecae6;
+    border-radius: 7px;
+    height: 25px;
+    border-width: 3px;
+    border-color: #023047;
+}
+
+button{
+    margin-top: 5px;
+    background-color: #023047;
+    border-color: white;
+    border-radius: 7px;
+    font-size: large;
+    font-weight: bold;
+    color: #ffaa00;
+    height: 50px;
+    width: 300px;
+}
+
+button:hover{
+    background-color: #ffaa00;
+    border-color: #023047;
+    border-radius: 7px;
+    font-size: x-large;
+    font-weight: bolder;
+    color: #023047;
+    height: 50px;
+    width: 300px;
+    transition: 0.5s ease-in;
+}
+
+
+#acc:hover, #race:hover, #disability:hover, #cover-letter:hover, #position:hover, #status:hover, #gender:hover{
+    background-color: #ffaa00;
+    color: #023047;
+    transform: scale(1.05);
+    transition: 1s; 
+    border-color: #023047;
+}
+
+#contact:hover{
+    background-color: #ffaa00;
+    color: #023047;
+    transform: scale(1.05);
+    transition: 1s; 
+    border-color: #023047;
+}
